@@ -1,0 +1,7 @@
+/* Minimal styling, Chakra UI handles the rest */
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #f7fafc;
+  margin: 0;
+  padding: 0;
+}
